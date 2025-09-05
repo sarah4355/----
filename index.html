@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="stylesheet" href="css/swiper.min.css">
+    <link rel="stylesheet" href="css/index.css">
+
+</head>
+
+<body>
+    <section class="wrap">
+        <!-- 头部模块 -->
+        <header class="header">黑马</header>
+        <!-- 金刚区模块 -->
+        <nav class="nav">
+            <a href="#" class="item">
+                <span class="nav_icon_icon1"></span>
+                <span>生日蛋糕</span>
+            </a>
+            <a href="#" class="item">
+                <span class="nav_icon_icon2"></span>
+                <span>大麦演出</span>
+            </a>
+            <a href="#" class="item">
+                <span class="nav_icon_icon3"></span>
+                <span>品诺电影</span>
+            </a>
+            <a href="#" class="item">
+                <span class="nav_icon_icon4"></span>
+                <span>米面粮油</span>
+            </a>
+            <a href="#" class="item">
+                <span class="nav_icon_icon5"></span>
+                <span>品牌馆</span>
+            </a>
+            <a href="#" class="item">
+                <span class="nav_icon_icon6"></span>
+                <span>麦当劳</span>
+            </a>
+        </nav>
+        <!-- go模块 -->
+        <section class="go">
+            <img src="unpload/banner.png" alt="">
+        </section>
+    </section>
+    <!-- 就业指导模块 -->
+    <!-- 底部模块 -->
+    <footer>
+        <a href="#">
+            <img src="img/home.png" alt="">
+            <span>首页</span>
+        </a>
+        <a href="#">
+            <img src="img/service.png" alt="">
+            <span>工作台</span>
+        </a>
+        <a href="#">
+            <img src="img/shop.png" alt="">
+            <span>福利商城</span>
+        </a>
+        <a href="#">
+            <img src="img/mine.png" alt="">
+            <span>我的</span>
+        </a>
+
+    </footer>
+
+
+
+    <script src="js/flexible.js"></script>
+    <script src="js/swiper.min.js"></script>
+    <!-- 第一个函数里面是就业指导轮播图 -->
+    <script>
+        (function () {
+            var swiper = new Swiper('.swiper-container', {
+                slidesPerView: 3,
+                spaceBetween: 30,
+                centeredSlides: true,
+                loop: true,
+                // 添加左右箭头
+                navigation: {
+                    nextEl: ".swiper-button-next",
+                    prevEl: ".swiper-button-prev",
+                },
+            });
+        })();
+    </script>
+
+</body>
+
+</html>

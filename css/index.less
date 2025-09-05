@@ -1,0 +1,242 @@
+body {
+    min-width: 320px;
+    max-width: 750px;
+    background: #f5f5f5;
+    margin: 0 auto;
+    font-size: 20px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* 约束屏幕大小固定为750px,当屏幕超过750时，html中 font-size的大小为10rem */
+@media screen and (min-width:750px) {
+    html {
+        font-size: 37.5px !important;
+    }
+}
+
+div {
+    width: 2.6667rem;
+    height: 2.6667rem;
+    // background-color: rgb(238, 166, 78);
+}
+
+a {
+    text-decoration: none;
+}
+
+img {
+    vertical-align: start;
+    overflow: hidden;
+}
+
+.wrap {
+    background-color: #fff;
+}
+
+.header {
+    height: 1.1733rem;
+    border-bottom: 1px solid #eee;
+    line-height: 1.1733rem;
+    font-size: .48rem;
+    color: #333;
+    text-align: center;
+}
+
+.nav {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    margin-top: .1333rem;
+
+    a {
+        width: 33.33%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin: .2133rem 0;
+
+        [class^="nav_icon"] {
+            width: .8533rem;
+            height: (1.7067rem / 2);
+            background: url(../img/cake.png)no-repeat;
+            background-size: .8533rem auto;
+            margin-bottom: .1333rem;
+        }
+
+        .nav_icon_icon2 {
+            background: url(../img/damai.png)no-repeat;
+            background-size: .8533rem auto;
+        }
+
+        .nav_icon_icon3 {
+            background: url(../img/movie.png)no-repeat;
+            background-size: .8533rem auto;
+        }
+
+        .nav_icon_icon4 {
+            background: url(../img/you.png)no-repeat;
+            background-size: .8533rem auto;
+        }
+
+        .nav_icon_icon5 {
+            background: url(../img/pin.png)no-repeat;
+            background-size: .8533rem auto;
+        }
+
+        .nav_icon_icon6 {
+            background: url(../img/mai.png)no-repeat;
+            background-size: .8533rem auto;
+        }
+
+        // 选择后面4个子元素去掉顶部margin-top
+        &:nth-child(n+4) {
+            margin-top: 0;
+        }
+    }
+
+    span {
+        font-size: .32rem;
+        font-weight: 400;
+        color: #666;
+    }
+}
+
+// go模块
+.go {
+    margin: .1333rem .1333rem 0 .1333rem;
+}
+
+.go img {
+    width: 100%;
+}
+
+// 就业指导模块
+.content {
+    background-color: #fff;
+    padding: .32rem;
+    margin-top: .2667rem;
+
+    .con_hd {
+        display: flex;
+        width: 100%;
+        justify-content: space-between;
+        height: 1.0133rem;
+        line-height: 1.0133rem;
+
+        h4 {
+            position: relative;
+            flex: 1;
+            font-size: .4rem;
+            margin: 0;
+            color: #333;
+            padding-left: .7467rem;
+
+            &::before {
+                position: absolute;
+                top: .1333rem;
+                left: 0;
+                content: "";
+                width: .64rem;
+                height: .64rem;
+                background: url(../fonts/choujiang.png) no-repeat;
+                background-size: .64rem auto;
+            }
+        }
+
+        .more {
+            position: relative;
+            font-size: .32rem;
+            color: #999;
+            padding-right: .2667rem;
+
+            &::after {
+                position: absolute;
+                top: .3733rem;
+                right: 0;
+                content: "";
+                width: .2133rem;
+                height: .2133rem;
+                border-top: 1.5px solid #999;
+                border-right: 1.5px solid #999;
+                transform: rotate(45deg);
+                margin-left: .2133rem;
+            }
+        }
+    }
+}
+
+// 轮播图模块
+.get_job_focus {
+    .swiper-container {
+        width: 100%;
+        height: 100%;
+    }
+
+    .swiper-slide {
+        text-align: center;
+        font-size: 10px !important;
+        background: #fff;
+
+        /* Center slide text vertically */
+        display: -webkit-box;
+        display: -ms-flexbox;
+        display: -webkit-flex;
+        display: flex;
+        flex-direction: column;
+        -webkit-box-pack: center;
+        -ms-flex-pack: center;
+        -webkit-justify-content: center;
+        justify-content: center;
+        -webkit-box-align: center;
+        -ms-flex-align: center;
+        -webkit-align-items: center;
+        align-items: center;
+        transition: 300ms;
+        transform: scale(0.8);
+    }
+
+    .swiper-slide-active,
+    .swiper-slide-duplicate-active {
+        transform: scale(1);
+    }
+
+}
+
+// 底部模块
+footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    display: flex;
+    width: 100%;
+    height: 55px;
+    background-color: #fff;
+    z-index: 9999;
+    border-top: 1px solid #eee;
+    padding: 5px;
+
+    a {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        width: 25%;
+        text-align: center;
+        font-size: .2667rem;
+        color: #999;
+        margin-bottom: 0;
+
+        img {
+            width: 32px;
+            height: 32px;
+            background-size: 24px auto;
+        }
+
+
+    }
+
+}
